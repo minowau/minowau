@@ -138,9 +138,11 @@ A language-model engineering and experimentation project focused on training, be
 
 <img src="https://streak-stats.demolab.com?user=minowau&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%"/>
 
+
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=minowau&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=minowau&theme=tokyonight" width="100%" alt="GitHub Contribution Activity"/>
+
 
 </div>
 --
