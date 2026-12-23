@@ -1,68 +1,60 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&color=00FFFF&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B%2C+I'm+Minowau;Full-stack+%2F+ML+Developer">
-</h1>
+# 🎮 Hi, I'm Jaswant Prabhas Jupalli
 
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="50px">
-</p>
+### Player 1: ML systems · Backend infrastructure · Open source that ships
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/235328541-776b7d44-999b-4f9e-8b82-27d2bfa36f7a.gif" width="100%" />
-</p>
+Integrated M.Tech CSE student at **IIIT Bangalore**. I like boss-level problems where the fix has to be proven — reproduced, tested, reviewed, and merged — not just described.
+
+[![GitHub](https://img.shields.io/badge/GitHub-minowau-181717?style=flat&logo=github)](https://github.com/minowau)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jaswant_Prabhas_Jupalli-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/jaswant-prabhas-jupalli-75732b280)
+[![Topmate](https://img.shields.io/badge/Topmate-jaswant__prabhas-FF5A5F?style=flat)](https://topmate.io/jaswant_prabhas)
 
 ---
 
-### 🗂️ Repository Stats
+## 🕹️ Character sheet
 
-![Profile Trophy](https://github-profile-trophy.vercel.app/?username=minowau&theme=tokyonight&no-frame=true&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C)
+| Stat | Build |
+|---|---|
+| **Class** | ML / LLM Engineer + Software Engineer |
+| **Guild** | Meshery / Layer5 open source |
+| **Special move** | Reproduce → root-cause → fix → tests → merge |
+| **Side quest** | Tutoring Python, mentoring real-world projects |
+| **Current quest** | Opt-in wait-for-ready design deployment in Meshery |
 
-![Visitor Count](https://komarev.com/ghpvc/?username=minowau&color=blueviolet&style=flat-square)
+## 🏆 Achievements unlocked
 
----
+- 🟢 **List Expansion** — Expanded typed Kubernetes `*List` kinds into items on Meshery manifest import, with malformed-item reporting
+- 🧬 **Clone Keeper** — Preserved metadata, styles, and `dependsOn` when cloning a Meshery design
+- ♿ **Accessibility Combo** — Search/tooltip accessible names + keyboard tab-order fixes in Meshery UI
+- ⏸️ **Promise Settler** — Fixed Sistent `PromptComponent.show()` so every dismissal settles exactly once
+- 🛡️ **Security Scout** — Reported Docker Extension proxy token exposure with local fake-token reproduction
+- 🎙️ **Speech ML** — Whisper Hindi LoRA baselines + training pipeline
+- 🤖 **Agent Builder** — Scogo computer-use agent prototype
 
-### 📊 GitHub Stats & Language Usage
+## ⚔️ Skill tree
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=minowau&show_icons=true&theme=tokyonight&hide_rank=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minowau&layout=compact&theme=tokyonight" height="180"/>
-</p>
+**Languages:** Python · Go · TypeScript · JavaScript · SQL  
+**ML:** PyTorch · Transformers · Whisper · LoRA · LLM evaluation  
+**Backend / Infra:** Kubernetes · Docker · REST · GraphQL  
+**Frontend:** React · Next.js  
+**Tools:** Git · GitHub Actions · Linux · Playwright
 
----
+## 🗺️ Campaign log
 
-### 🔥 GitHub Streak
+- **NVIDIA** — Machine Learning Intern, Red Team
+- **Datacurve** — LLM Benchmark Development Contributor
+- **Shipd** — AI Intern
+- **Web Science Lab, IIIT Bangalore** — ML Intern
+- **TranquilMind** — ML Researcher Intern
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=minowau&theme=highcontrast" alt="GitHub Streak" />
-</p>
+## 🎯 How I play
 
----
+1. Reproduce before fixing.
+2. Find root cause, not symptom.
+3. Keep scope tight, description clear: Problem / Root cause / Fix / Tests.
+4. Reply to reviews with evidence, follow through to merge.
 
-### 🧠 Commit Heatmap
+## 🚀 Next level
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=minowau&theme=tokyo-night&hide_border=true)](https://github.com/minowau)
+Open to **remote / India internships** in SWE and ML/LLM — can start immediately, 3–6 months.
 
-
-
-
-
-### 🧰 Tech Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css,react,nodejs,mongodb,figma,tailwind,tensorflow,pytorch" />
-</p>
-
----
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jaswant-prabhas-jupalli-75732b280/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge" alt="LinkedIn Badge" />
-  </a>
-  <a href="https://instagram.com/_.prabhas._pvt" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&style=for-the-badge" />
-  </a>
-  <a href="https://www.leetcode.com/jupalliprabhas" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&style=for-the-badge" />
-  </a>
-</p>
-
-
+**Connect:** [@minowau](https://github.com/minowau) · [LinkedIn](https://www.linkedin.com/in/jaswant-prabhas-jupalli-75732b280) · [Topmate](https://topmate.io/jaswant_prabhas)
