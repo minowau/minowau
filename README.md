@@ -130,21 +130,20 @@ A language-model engineering and experimentation project focused on training, be
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=minowau&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=minowau&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minowau&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.demolab.com/?user=minowau&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minowau&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=minowau&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=minowau&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=minowau&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" width="100%"/>
 
 </div>
-
----
+--
 
 ## Engineering Philosophy
 
